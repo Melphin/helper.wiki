@@ -1,5 +1,12 @@
 Time helper
 
+````java
+/*   JAVA  */
+public class com.melphin.helper.Time;
+/*    C#   */
+public static class com.melphin.helper.hTime;
+````
+
 Содержит часто используемые временные константы. Все значения констант в миллисекундах.
 
 * ONE_MILLISECOND
